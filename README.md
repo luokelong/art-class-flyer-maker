@@ -6,6 +6,10 @@
 
 Create charming, hand-illustrated art class posters and handouts in seconds—right from your browser with no design software required. **Art Class Flyer Maker** lets you customize your headline, schedule, venue, optional age or fee note, and registration details, swap between three whimsical vector illustration scenes and three decorative hand-drawn frames, switch between full-page posters and 2-up half-page handouts, and export a razor-sharp 100% vector PDF in US Letter or A4.
 
+Visit [https://printreadytool.com/tools/art-class-flyer-maker](https://printreadytool.com/tools/art-class-flyer-maker) to try out online tool.
+
+![Art Class Flyer Maker](https://static.printreadytool.com/tool-preview/1798678109974-3k9tui.png)
+
 ## Key Features
 
 - **100% Pure Vector Artwork & Typography** — Every scalloped loop, corner starburst, botanical sprig, paintbrush, and letter is drawn as crisp scalable vector paths so flyers print cleanly at any resolution with zero pixelation.
@@ -20,21 +24,21 @@ Create charming, hand-illustrated art class posters and handouts in seconds—ri
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp black-and-white hand-drawn linework on clean white paper | Everyday school photocopiers, low-ink printing, or printing onto colored pastel paper |
-| **Blush & Cobalt** | Pro | Soft pastel blush pink backdrop with bold cobalt blue ink and coral floral accents | Playful weekend art clubs, kids' painting classes, and community flyers |
-| **Sunny Sky** | Pro | Warm buttercream paper with deep indigo ink and bright tangerine accents | Summer art camps, Saturday workshops, and cheerful classroom notices |
-| **Sage & Terracotta** | Pro | Soft botanical sage-cream paper with forest teal ink and warm terracotta accents | Nature sketching sessions, ceramic clubs, and botanical studio workshops |
+| Theme                 | Tier | Visual Style                                                                       | Best For                                                                              |
+| --------------------- | ---- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| **Ink Saver**         | Free | Crisp black-and-white hand-drawn linework on clean white paper                     | Everyday school photocopiers, low-ink printing, or printing onto colored pastel paper |
+| **Blush & Cobalt**    | Pro  | Soft pastel blush pink backdrop with bold cobalt blue ink and coral floral accents | Playful weekend art clubs, kids' painting classes, and community flyers               |
+| **Sunny Sky**         | Pro  | Warm buttercream paper with deep indigo ink and bright tangerine accents           | Summer art camps, Saturday workshops, and cheerful classroom notices                  |
+| **Sage & Terracotta** | Pro  | Soft botanical sage-cream paper with forest teal ink and warm terracotta accents   | Nature sketching sessions, ceramic clubs, and botanical studio workshops              |
 
 > All **Pro** themes can be previewed freely in real time before downloading. Free-tier exports using the **Ink Saver** theme include a subtle centered `PrintReadyTool.com` footer credit; Pro members and Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -53,21 +57,27 @@ Create charming, hand-illustrated art class posters and handouts in seconds—ri
 ## Frequently Asked Questions
 
 ### How do I hide the Age / Fee Note line?
+
 Simply clear the **Age / Fee Note** input field under **1. Flyer Details**. When left blank, the line disappears cleanly and the contact section adjusts automatically.
 
 ### What is the difference between Full-Page (1-Up) and Half-Page (2-Up)?
+
 **Full-Page (1-Up)** creates one full-sheet poster ideal for walls, doors, and community bulletin boards. **Half-Page (2-Up)** places two upright half-sheet flyers on a single US Letter or A4 page separated by a dashed cut guide so you can cut paper consumption in half for handouts.
 
 ### Can I preview Pro color themes before downloading?
+
 Yes. You can freely preview **Blush & Cobalt**, **Sunny Sky**, and **Sage & Terracotta** with your own text and artwork in real time, or select **Ink Saver** for free-tier export.
 
 ### Does the printed flyer include a watermark?
+
 Free-tier exports using the free **Ink Saver** theme include a small, non-intrusive `PrintReadyTool.com` credit centered in the bottom margin outside the decorative border. Pro members and all Pro themes export with zero watermark.
 
 ### Can I print colorful flyers without using lots of color ink?
+
 Yes. Choose the free **Ink Saver** theme and load pastel pink, buttercream, or sage colored paper into your printer—your black-ink linework and typography will pop cleanly while using minimal ink.
 
 ### Will my flyer edits stay saved if I refresh the browser?
+
 Yes. Your customized text, layout mode, illustration scene, frame style, paper size, and theme are automatically saved locally on your device and restored whenever you return.
 
 ## Keywords
