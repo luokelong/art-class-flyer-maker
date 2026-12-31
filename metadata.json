@@ -1,0 +1,8 @@
+{
+  "name": "Art Class Flyer Maker",
+  "description": "Customize class details, doodle scenes, frames & themes in an offline-ready 100% vector printable PDF flyer maker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
